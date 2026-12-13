@@ -1,7 +1,13 @@
-# BIM-AI Studio App
+# BIM-AI Studio App · Revit 2027
 
-BIM-AI Studio 应用层：Revit 2027 加载入口、WebView2 界面、Agent 循环、
-OpenAI-compatible 模型接入、PDF 处理与 MCP 集成。
+这里维护 Revit 2027 的加载入口、WebView2 侧栏、内嵌 Agent 循环、模型接入和 PDF 处理。项目的重点是让外部 Agent 处理读图、任务拆解和跨工具规划，插件负责提供项目上下文、执行工具和返回结果。
+
+**从哪里开始**
+
+- [Revit 2024 轻量插件与本地桥接](https://github.com/zsl95903-ui/BIM-AI-Studio/tree/main/revit2024) · 2024 用户从这里构建和安装。
+- [外部 Agent 接口与示例](https://github.com/zsl95903-ui/BIM-AI-Studio/blob/main/revit2024/AGENT-BRIDGE.md) · 面向 Codex、Claude Code、Google Antigravity 等客户端，按客户端支持选择 MCP 或本地脚本。
+- [2027 工具层与 MCP Server](https://github.com/zsl95903-ui/BIM-AI-Studio) · 开发工具、桥接和事务处理。
+- 维护 2027 应用层请继续阅读本页。下方构建步骤只适用于 2027。
 
 工具契约和 120 个工具实现位于
 [BIM-AI-Studio](https://github.com/zsl95903-ui/BIM-AI-Studio)，本仓库通过
